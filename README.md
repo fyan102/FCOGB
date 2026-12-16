@@ -3,7 +3,7 @@
 This repository contains the code and datasets for the paper "Orthogonal Gradient Boosting for Simpler Additive Rule Ensembles".
 
 ### Important Notes
-We have reimplemented the Orthogonal Gradient Boosting (OGB) code as a Python package called ```fastogb```. The package `fastogb` has also implemented more new features than the original `FCOGB` version. The new version is available at ```https://pypi.org/project/fastogb/```. The code is available at ```https://github.com/fyan102/fastogb```. Please use the new version to do the experiments with OGB. 
+We have reimplemented the Orthogonal Gradient Boosting (OGB) code as a Python package called ```fastogb```. The package `fastogb` has also implemented more new features than the original `FCOGB` version. The new version is available at [PyPI](https://pypi.org/project/fastogb/). The code is available at [GitHub](https://github.com/fyan102/fastogb). Please use the new version to do the experiments with OGB. 
 
 ### Citation
 
